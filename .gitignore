@@ -1,0 +1,45 @@
+# Credentials and environment variables
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Raw and processed datasets
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Trained machine learning models
+models/*
+!models/.gitkeep
+
+# Runtime logs
+logs/*
+!logs/.gitkeep
+*.log
+
+# Backup files
+requirements_backup/
+logs_backup.txt
+src/load_backup.py
+src/pipeline_backup.py
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE configuration
+.vscode/
+.idea/
