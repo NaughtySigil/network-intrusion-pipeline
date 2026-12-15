@@ -24,47 +24,9 @@ This project addresses that challenge by developing a repeatable data processing
 
 ## System Architecture
 
-```text
-Raw Network Traffic Dataset
-            |
-            v
-Extraction and Sampling
-            |
-            v
-Data Validation
-            |
-            v
-Transformation and Feature Engineering
-            |
-            v
-PostgreSQL Database
-            |
-            v
-Machine Learning Preprocessing
-            |
-     +------+------+
-     |             |
-     v             v
-Isolation       Random
-Forest          Forest
-     |             |
-     +------+------+
-            |
-            v
-Model Evaluation and Comparison
-            |
-            v
-Attack Category Analysis
-            |
-            v
-Prediction Ingestion
-            |
-            v
-PostgreSQL Analytical Views
-            |
-            v
-Streamlit Security Dashboard
-```
+![System Architecture](documentation/system_architecture.png)
+
+*Figure 1. End-to-end network intrusion detection and security intelligence architecture.*
 
 Centralized logging, exception handling, and automated orchestration support the pipeline throughout its execution.
 
@@ -138,6 +100,12 @@ Validated and transformed records are loaded into PostgreSQL. Database constrain
 
 Individual processing scripts are coordinated through a centralized orchestration script that records execution times, monitors stage completion, and terminates execution when critical errors occur.
 
+#### Successful Pipeline Execution
+
+![Pipeline Execution](documentation/pipeline_execution.png)
+
+*Figure 3. Successful execution of the automated data engineering and machine learning pipeline.*
+
 ## Database Architecture
 
 The PostgreSQL database contains three primary tables:
@@ -199,6 +167,12 @@ Both models were evaluated against the same 5,954 testing records.
 ![Feature Importance](reports/random_forest_feature_importance.png)
 
 ## Security Intelligence Findings
+
+### Dashboard Preview
+
+![Security Intelligence Dashboard](documentation/dashboard_screenshot.png)
+
+*Figure 2. Interactive Streamlit dashboard displaying network traffic analysis and security intelligence.*
 
 Random Forest demonstrated substantially stronger overall intrusion detection performance, correctly identifying 3,832 of the 4,048 malicious testing connections.
 
