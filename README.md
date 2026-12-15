@@ -195,3 +195,17 @@ These findings demonstrate the importance of evaluating intrusion detection syst
 ## Security Intelligence Dashboard
 
 An interactive Streamlit dashboard provides access to network traffic statistics, intrusion detection results, model comparisons, and threat assessment information
+
+### Dataset Attribution
+
+This project utilizes the UNSW-NB15 network intrusion
+detection dataset developed by researchers at the
+Australian Centre for Cyber Security (ACCS) at the
+University of New South Wales (UNSW).
+
+The original dataset is not distributed with this
+repository. Users must obtain the dataset separately
+and comply with its applicable usage requirements.
+
+Dataset information:
+https://research.unsw.edu.au/projects/unsw-nb15-dataset
