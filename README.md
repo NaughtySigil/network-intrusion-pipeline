@@ -209,3 +209,12 @@ and comply with its applicable usage requirements.
 
 Dataset information:
 https://research.unsw.edu.au/projects/unsw-nb15-dataset
+
+## License
+
+The original source code developed for this project is
+licensed under the MIT License. See the [LICENSE](LICENSE)
+file for details.
+
+The UNSW-NB15 dataset and third-party dependencies remain
+subject to their respective licenses and usage requirements.
